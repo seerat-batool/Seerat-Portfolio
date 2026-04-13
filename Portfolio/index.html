@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- custom css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- header section -->
+
+  <header class="header">
+    <a href="#" class="logo">Portfo<span>lio</span></a>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- home section  -->
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Seerat Batool</h1>
+      <h3>And I'm a <span class="multiple-text"></span></h3>
+      <p>I create digital experiences that inspire and engage.
+        With a passion for clean design and innovative solutions,
+        I transform ideas into beautiful, functional realities</p>
+
+      <div class="social-media">
+        <a href="https://www.facebook.com/share/18EszRkjYb/"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.instagram.com/_seeratbatool_?igsh=emQ5M2tqZmtydXY2&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/seerat-batool-129844363"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+      <a href="#contact" class="btn">Get In Touch</a>
+
+    </div>
+
+    <div class="home-img">
+      <img src="Images/Bg-Profile.png" alt="Profile">
+    </div>
+  </section>
+
+  <!-- about section -->
+
+  <section class="about-container" id="about">
+
+    <div class="hexagon">
+      <img src="Images/About-Profile.png" alt="Profile">
+    </div>
+
+    <div class="about-text">
+
+      <h1>About <span>Me</span> </h1>
+
+      <p>
+        I’m a creative <span><b>GRAPHIC DESIGNER</b></span> and <span><b>FRONTEND DEVELOPER</b></span> with a strong
+        passion
+        for crafting visually appealing and user-friendly digital experiences. I enjoy
+        turning ideas into reality by designing clean, modern interfaces and building
+        responsive, high-performing websites. With a keen eye for detail and a focus on
+        both aesthetics and functionality, I strive to create designs that not only look
+        great but also provide a smooth user experience. I am always eager to learn new
+        trends and technologies to continuously improve my skills and deliver better results.
+      </p>
+
+      <a class="btn" href="Resume.html">Resume</a>
+
+    </div>
+
+  </section>
+
+  <!-- services section -->
+
+  <section class="services" id="services">
+
+    <h1>My <span>Services</span></h1>
+
+    <div class="service-container">
+
+      <div class="service-card">
+        <i class="fa-solid fa-code"></i>
+        <h3>FE Developer</h3>
+        <p>I build responsive and high-performing websites using modern
+          technologies. My focus is on clean code, smooth animations,
+          and seamless user experience across all devices.</p>
+        <button onclick="showMore()">Read More</button>
+      </div>
+
+
+      <div class="service-card">
+        <i class="fa-solid fa-palette"></i>
+        <h3>UI/UX Design</h3>
+        <p>I design modern, user-friendly interfaces that enhance user
+          experience. From wireframes to high-fidelity designs, I focus
+          on clean layouts, visual hierarchy, and usability.</p>
+        <button onclick="showMore()">Read More</button>
+      </div>
+
+
+      <div class="service-card">
+        <i class="fa-solid fa-pen-nib"></i>
+        <h3>Graphic Design</h3>
+        <p>I create visually appealing designs that communicate your
+          brand effectively. From social media posts to complete brand
+          identity, I ensure consistency and creativity.</p>
+        <button onclick="showMore()">Read More</button>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <!-- projects section -->
+
+  <section class="projects" id="projects">
+    <h1>Latest <span>Projects</span></h1>
+
+    <div class="project-container">
+
+      <!-- LEFT CONTENT -->
+      <div class="project-info">
+        <h1 id="project-number">01</h1>
+        <h3 id="project-title">Frontend Project</h3>
+        <p id="project-desc">
+          A modern responsive website built using HTML, CSS and JavaScript.
+        </p>
+
+        <p class="tech" id="project-tech">HTML5, CSS3, JavaScript</p>
+
+        <div class="social-media">
+          <a href="#" target="_blank"><i class="fa fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/seerat-batool"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="project-image">
+        <img id="project-img" src="Images/Project-2.png" alt="project">
+      </div>
+
+    </div>
+
+
+    <!-- NAV BUTTONS -->
+    <div class="nav-btns">
+      <button id="prev"><i class="fa fa-chevron-left"></i></button>
+      <button id="next"><i class="fa fa-chevron-right"></i></button>
+    </div>
+
+  </section>
+
+  <!-- contact section -->
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-left">
+        <h1>Let’s Work Together</h1>
+        <p>I’m open to new projects and collaborations. As a developer and graphic designer,
+          I turn ideas into creative and functional designs. Feel free to reach out!</p>
+
+        <div class="info">
+          <div class="item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p>seeratbatool613@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h3>Address</h3>
+              <p>Sukkur, Pakistan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE FORM -->
+      <div class="contact-right">
+        <h2>Contact <span>Me!</span></h2>
+
+        <form id="contactForm">
+          <div class="input-row">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+          </div>
+
+          <div class="input-row">
+            <input type="tel" placeholder="Phone Number">
+            <input type="text" placeholder="Subject">
+          </div>
+
+          <textarea placeholder="Your Message" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- footer -->
+
+  <footer class="footer">
+    <div class="footer-text">
+      <p>Created By Seerat | &copy; 2026 All Rights Reserved.</p>
+    </div>
+
+    <div class="footer-iconTop">
+      <a href="#home"><i class="fa-solid fa-circle-arrow-up"></i></a>
+    </div>
+  </footer>
+
+
+  <!-- custom js -->
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
